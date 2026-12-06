@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <script src="script.js" defer></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+            <div class="nav-address border" id="nav-address" role="button" tabindex="0">
+                <p class="address-first"> Deliver to</p>
+                <div class="address-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="address-sec"> Pakistan</p>
+                </div>
+            </div>
+            <div class="nav-search">
+                <select class="search-select">
+                    <option value="all">All</option>
+                    <option value="clothes">Clothes</option>
+                    <option value="health">Health &amp; Personal Care</option>
+                    <option value="furniture">Furniture</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="students">Student Essentials</option>
+                    <option value="pets">Pet Care</option>
+                    <option value="toys">Toys</option>
+                    <option value="fashion">Fashion</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" class="search-input" id="search-input" aria-label="Search Amazon">
+                <div class="search-icon" id="search-btn" role="button" tabindex="0" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="nav-signin border" id="nav-signin" tabindex="0">
+                <p><span id="hello-text">Hello, sign in</span></p>
+                <p class="nav-sec"> Accounts &amp; Lists</p>
+                <!-- Dropdown menu: opens on hover (desktop) or tap (mobile) -->
+                <div class="account-menu" id="account-menu">
+                    <button class="menu-main-btn" id="account-main-btn">Sign in</button>
+                    <ul>
+                        <li data-toast="Your Account">Your Account</li>
+                        <li data-toast="Your Orders">Your Orders</li>
+                        <li data-toast="Your Wish List">Your Wish List</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="nav-return border" id="nav-return" role="button" tabindex="0">
+                <p><span>Returns</span></p>
+                <p class="nav-sec"> & Orders</p>
+            </div>
+            <div class="nav-cart border" id="nav-cart" role="button" tabindex="0">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cart-count">0</span>
+                Cart
+            </div>
+        </div>
+        <div class="panel">
+            <div class="panel-all" id="menu-btn" role="button" tabindex="0">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="panel-ops">
+                <p>Todays Deals</p>
+                <p>Customer Service</p>
+                <p>Registry</p>
+                <p>Gift Cards</p>
+                <p>Sell</p>
+            </div>
+            <div class="panel-deals" id="deals-link" role="button" tabindex="0">
+                Shop deals in Electronics
+            </div>
+        </div>
+    </header>
+    <div class="hero-section">
+        <div class="hero-msg">
+            <p> Enter the text from amazon web hero section <a href="https://www.amazon.in" target="_blank" rel="noopener">Click here to go to amazon.in</a></p>
+        </div>
+    </div>
+    <!-- Shows how many products match the current search / category -->
+    <div class="search-status" id="search-status" hidden></div>
+    <div class="shop-section">
+        <div class="box" data-cat="clothes">
+            <div class="box-content">
+                <h2>Clothes</h2>
+                <div class="box-img" style="background-image: url(cloths.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="health">
+            <div class="box-content">
+                <h2>Health & Personal Care</h2>
+                <div class="box-img" style="background-image: url(health.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="furniture">
+            <div class="box-content">
+                <h2>Furniture</h2>
+                <div class="box-img" style="background-image: url(furniture3.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="electronics">
+            <div class="box-content">
+                <h2>Electronics</h2>
+                <div class="box-img" style="background-image: url(game.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="students">
+            <div class="box-content">
+                <h2>Must-haves for every student</h2>
+                <div class="box-img" style="background-image: url(must-have.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="pets">
+            <div class="box-content">
+                <h2>Pet Care</h2>
+                <div class="box-img" style="background-image: url(petcare.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="toys">
+            <div class="box-content">
+                <h2>New Arrival in Toys</h2>
+                <div class="box-img" style="background-image: url(Transformers-toys.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="box" data-cat="fashion">
+            <div class="box-content">
+                <h2>Discover Fashion Trends</h2>
+                <div class="box-img" style="background-image: url(trend.jpg);"></div>
+                <div class="box-actions">
+                    <p class="see-more">See more</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="foot-panel1" id="back-to-top" role="button" tabindex="0">
+            Back to Top
+        </div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Amazon Sciences</a>
+            </ul>
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Amazon Sciences</a>
+            </ul>
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Amazon Sciences</a>
+            </ul>
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Amazon Sciences</a>
+            </ul>
+        </div>
+        <div class="foot-panel3">
+            <div class="logo2">
+                <img src="amazon2.jpg" alt="Amazon logo">
+            </div>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">Copyright</div>
+        </div>
+    </footer>
+
+    <!-- ===== Everything below is hidden until JavaScript opens it ===== -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Side menu (opens with the "All" button) -->
+    <aside class="drawer drawer-left" id="side-menu" aria-label="Menu">
+        <div class="drawer-head"><span id="side-hello">Hello, sign in</span><button class="close-btn" data-close aria-label="Close">&times;</button></div>
+        <h3>Shop by Category</h3>
+        <ul class="cat-list">
+            <li data-cat="all">All Products</li>
+            <li data-cat="clothes">Clothes</li>
+            <li data-cat="health">Health &amp; Personal Care</li>
+            <li data-cat="furniture">Furniture</li>
+            <li data-cat="electronics">Electronics</li>
+            <li data-cat="students">Student Essentials</li>
+            <li data-cat="pets">Pet Care</li>
+            <li data-cat="toys">Toys</li>
+            <li data-cat="fashion">Fashion</li>
+        </ul>
+    </aside>
+
+    <!-- Cart (opens from the "Cart" button) -->
+    <aside class="drawer drawer-right" id="cart-panel" aria-label="Cart">
+        <div class="drawer-head"><span>Shopping Cart</span><button class="close-btn" data-close aria-label="Close">&times;</button></div>
+        <ul class="cart-list" id="cart-list"></ul>
+        <div class="cart-foot">
+            <button class="btn-yellow" id="checkout-btn">Proceed to checkout</button>
+            <button class="btn-light" id="clear-cart-btn">Clear cart</button>
+        </div>
+    </aside>
+
+    <!-- Choose your location -->
+    <div class="modal" id="location-modal" role="dialog" aria-label="Choose your location">
+        <h3>Choose your location</h3>
+        <p>Delivery options and speeds can change depending on your location.</p>
+        <select id="country-select">
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>United Arab Emirates</option>
+            <option>Saudi Arabia</option>
+            <option>Oman</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+            <option>Canada</option>
+        </select>
+        <div class="modal-actions">
+            <button class="btn-yellow" id="location-done">Done</button>
+            <button class="btn-light" data-close>Cancel</button>
+        </div>
+    </div>
+
+    <!-- Sign in -->
+    <div class="modal" id="signin-modal" role="dialog" aria-label="Sign in">
+        <h3>Sign in</h3>
+        <label for="email-input">Email</label>
+        <input type="text" id="email-input" placeholder="name@example.com" autocomplete="off">
+        <label for="password-input">Password</label>
+        <input type="password" id="password-input" placeholder="At least 6 characters">
+        <p class="form-error" id="signin-error"></p>
+        <div class="modal-actions">
+            <button class="btn-yellow" id="signin-submit">Sign in</button>
+            <button class="btn-light" data-close>Cancel</button>
+        </div>
+        <small>Demo only: nothing is sent or saved on a server.</small>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+</body>
+
+</html>
